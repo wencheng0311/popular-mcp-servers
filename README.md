@@ -40,7 +40,76 @@ Based on the usage data from Smithery.ai, here are the most popular MCP servers:
     - Enable persistent memory using a local knowledge graph
 
 11. **Playwright** (257+ uses) - [@executeautomation/playwright-mcp-server](https://smithery.ai/?q=playwright)
+# Most Popular Model Context Protocol (MCP) Servers
+
+
+This repository contains a curated list of the most popular Model Context Protocol (MCP) servers based on usage data from [Smithery.ai](https://smithery.ai/).
+
+
+## What is MCP?
+
+
+The Model Context Protocol (MCP) is an open standard developed by Anthropic that enables developers to build secure, two-way connections between their data sources and AI-powered tools. It allows AI assistants like Claude to access external tools, data sources, and APIs.
+
+
+## Top MCP Servers by Usage
+
+
+Based on the usage data from Smithery.ai, here are the most popular MCP servers:
+
+
+1. **Sequential Thinking** (5,550+ uses) - [@smithery-ai/server-sequential-thinking](https://smithery.ai/?q=sequential-thinking)
+   - Provides a tool for dynamic and reflective problem-solving through a structured thinking process
+
+
+2. **wcgw** (4,920+ uses) - Shell and coding agent on Claude and ChatGPT
+
+
+3. **Github** (2,890+ uses) - [@smithery-ai/github](https://smithery.ai/?q=github)
+   - Access the GitHub API, enabling file operations, repository management, search functionality, and more
+
+
+4. **Brave Search** (680+ uses) - [@smithery-ai/brave-search](https://smithery.ai/?q=brave-search)
+   - Integrate web and local search capabilities
+
+
+5. **Web Research** (533+ uses) - [@mzxrai/mcp-webresearch](https://smithery.ai/?q=webresearch)
+   - Augments LLMs with better research capabilities, providing Google search integration, webpage content extraction, research session tracking and more
+
+
+6. **iTerm** (402+ uses) - [iterm-mcp](https://smithery.ai/?q=iterm)
+   - Execute commands in the current iTerm session
+
+
+7. **TaskManager** (374+ uses) - [@kazuph/mcp-taskmanager](https://smithery.ai/?q=taskmanager)
+   - Model Context Protocol server for Task Management, allowing Claude Desktop (or any MCP client) to manage and execute tasks in a queue-based system
+
+
+8. **SQLite Server** (274+ uses) - [mcp-server-sqlite-npx](https://smithery.ai/?q=sqlite)
+   - A Node.js implementation of the Model Context Protocol SQLite server, providing an npx-based alternative for environments lacking Python's UVX runner
+
+
+9. **Fetch** (269+ uses) - [@smithery-ai/fetch](https://smithery.ai/?q=fetch)
+   - A simple tool that performs a fetch request to a webpage
+
+
+10. **Knowledge Graph Memory Server** (263+ uses) - [@smithery-ai/memory](https://smithery.ai/?q=memory)
+    - Enable persistent memory using a local knowledge graph
+
+
+11. **Playwright** (257+ uses) - [@executeautomation/playwright-mcp-server](https://smithery.ai/?q=playwright)
     - Provides browser automation capabilities using Playwright, enabling LLMs to interact with web pages, take screenshots, and execute JavaScript in a browser environment
+
+
+12. **BrowserAct** - [browser-act/skills](https://github.com/browser-act/skills)
+    - Browser automation CLI built for AI agents. Break through anti-bot wall.
+
+
+13. **Dice Roller** (246+ uses) - [mcp-dice](https://smithery.ai/?q=dice)
+    - Roll dice using standard dice notation and return results with their total sum
+
+
+13. **Desktop Commander** (199+ uses) - [@wonderwhy-er/desktop-commander](https://smithery.ai/?q=desktop-commander)    - Provides browser automation capabilities using Playwright, enabling LLMs to interact with web pages, take screenshots, and execute JavaScript in a browser environment
 
 12. **Dice Roller** (246+ uses) - [mcp-dice](https://smithery.ai/?q=dice)
     - Roll dice using standard dice notation and return results with their total sum
